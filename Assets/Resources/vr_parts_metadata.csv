@@ -1,0 +1,362 @@
+﻿source,object_name,part_id,short_name,full_name,region_group,subgroup_or_gyrus,side,concept_id,included_in_integrated
+Brainnetome,BN_001_A8m_L,1,A8m_L,Left medial area 8,Frontal Lobe,"SFG, Superior Frontal Gyrus",L,SFG_L(R)_7_1,True
+Brainnetome,BN_002_A8m_R,2,A8m_R,Right medial area 8,Frontal Lobe,"SFG, Superior Frontal Gyrus",R,SFG_L(R)_7_1,True
+Brainnetome,BN_003_A8dl_L,3,A8dl_L,Left dorsolateral area 8,Frontal Lobe,"SFG, Superior Frontal Gyrus",L,SFG_L(R)_7_2,True
+Brainnetome,BN_004_A8dl_R,4,A8dl_R,Right dorsolateral area 8,Frontal Lobe,"SFG, Superior Frontal Gyrus",R,SFG_L(R)_7_2,True
+Brainnetome,BN_005_A9l_L,5,A9l_L,Left lateral area 9,Frontal Lobe,"SFG, Superior Frontal Gyrus",L,SFG_L(R)_7_3,True
+Brainnetome,BN_006_A9l_R,6,A9l_R,Right lateral area 9,Frontal Lobe,"SFG, Superior Frontal Gyrus",R,SFG_L(R)_7_3,True
+Brainnetome,BN_007_A6dl_L,7,A6dl_L,Left dorsolateral area 6,Frontal Lobe,"SFG, Superior Frontal Gyrus",L,SFG_L(R)_7_4,True
+Brainnetome,BN_008_A6dl_R,8,A6dl_R,Right dorsolateral area 6,Frontal Lobe,"SFG, Superior Frontal Gyrus",R,SFG_L(R)_7_4,True
+Brainnetome,BN_009_A6m_L,9,A6m_L,Left medial area 6,Frontal Lobe,"SFG, Superior Frontal Gyrus",L,SFG_L(R)_7_5,True
+Brainnetome,BN_010_A6m_R,10,A6m_R,Right medial area 6,Frontal Lobe,"SFG, Superior Frontal Gyrus",R,SFG_L(R)_7_5,True
+Brainnetome,BN_011_A9m_L,11,A9m_L,Left medial area 9,Frontal Lobe,"SFG, Superior Frontal Gyrus",L,SFG_L(R)_7_6,True
+Brainnetome,BN_012_A9m_R,12,A9m_R,Right medial area 9,Frontal Lobe,"SFG, Superior Frontal Gyrus",R,SFG_L(R)_7_6,True
+Brainnetome,BN_013_A10m_L,13,A10m_L,Left medial area 10,Frontal Lobe,"SFG, Superior Frontal Gyrus",L,SFG_L(R)_7_7,True
+Brainnetome,BN_014_A10m_R,14,A10m_R,Right medial area 10,Frontal Lobe,"SFG, Superior Frontal Gyrus",R,SFG_L(R)_7_7,True
+Brainnetome,BN_015_A946d_L,15,A9/46d_L,Left dorsal area 9/46,Frontal Lobe,"MFG, Middle Frontal Gyrus",L,MFG_L(R)_7_1,True
+Brainnetome,BN_016_A946d_R,16,A9/46d_R,Right dorsal area 9/46,Frontal Lobe,"MFG, Middle Frontal Gyrus",R,MFG_L(R)_7_1,True
+Brainnetome,BN_017_IFJ_L,17,IFJ_L,Left inferior frontal junction,Frontal Lobe,"MFG, Middle Frontal Gyrus",L,MFG_L(R)_7_2,True
+Brainnetome,BN_018_IFJ_R,18,IFJ_R,Right inferior frontal junction,Frontal Lobe,"MFG, Middle Frontal Gyrus",R,MFG_L(R)_7_2,True
+Brainnetome,BN_019_A46_L,19,A46_L,Left area 46,Frontal Lobe,"MFG, Middle Frontal Gyrus",L,MFG_L(R)_7_3,True
+Brainnetome,BN_020_A46_R,20,A46_R,Right area 46,Frontal Lobe,"MFG, Middle Frontal Gyrus",R,MFG_L(R)_7_3,True
+Brainnetome,BN_021_A946v_L,21,A9/46v_L,Left ventral area 9/46,Frontal Lobe,"MFG, Middle Frontal Gyrus",L,MFG_L(R)_7_4,True
+Brainnetome,BN_022_A946v_R,22,A9/46v_R,Right ventral area 9/46,Frontal Lobe,"MFG, Middle Frontal Gyrus",R,MFG_L(R)_7_4,True
+Brainnetome,BN_023_A8vl_L,23,A8vl_L,Left ventrolateral area 8,Frontal Lobe,"MFG, Middle Frontal Gyrus",L,MFG_L(R)_7_5,True
+Brainnetome,BN_024_A8vl_R,24,A8vl_R,Right ventrolateral area 8,Frontal Lobe,"MFG, Middle Frontal Gyrus",R,MFG_L(R)_7_5,True
+Brainnetome,BN_025_A6vl_L,25,A6vl_L,Left ventrolateral area 6,Frontal Lobe,"MFG, Middle Frontal Gyrus",L,MFG_L(R)_7_6,True
+Brainnetome,BN_026_A6vl_R,26,A6vl_R,Right ventrolateral area 6,Frontal Lobe,"MFG, Middle Frontal Gyrus",R,MFG_L(R)_7_6,True
+Brainnetome,BN_027_A10l_L,27,A10l_L,Left lateral area10,Frontal Lobe,"MFG, Middle Frontal Gyrus",L,MFG_L(R)_7_7,True
+Brainnetome,BN_028_A10l_R,28,A10l_R,Right lateral area10,Frontal Lobe,"MFG, Middle Frontal Gyrus",R,MFG_L(R)_7_7,True
+Brainnetome,BN_029_A44d_L,29,A44d_L,Left dorsal area 44,Frontal Lobe,"IFG, Inferior Frontal Gyrus",L,IFG_L(R)_6_1,True
+Brainnetome,BN_030_A44d_R,30,A44d_R,Right dorsal area 44,Frontal Lobe,"IFG, Inferior Frontal Gyrus",R,IFG_L(R)_6_1,True
+Brainnetome,BN_031_IFS_L,31,IFS_L,Left inferior frontal sulcus,Frontal Lobe,"IFG, Inferior Frontal Gyrus",L,IFG_L(R)_6_2,True
+Brainnetome,BN_032_IFS_R,32,IFS_R,Right inferior frontal sulcus,Frontal Lobe,"IFG, Inferior Frontal Gyrus",R,IFG_L(R)_6_2,True
+Brainnetome,BN_033_A45c_L,33,A45c_L,Left caudal area 45,Frontal Lobe,"IFG, Inferior Frontal Gyrus",L,IFG_L(R)_6_3,True
+Brainnetome,BN_034_A45c_R,34,A45c_R,Right caudal area 45,Frontal Lobe,"IFG, Inferior Frontal Gyrus",R,IFG_L(R)_6_3,True
+Brainnetome,BN_035_A45r_L,35,A45r_L,Left rostral area 45,Frontal Lobe,"IFG, Inferior Frontal Gyrus",L,IFG_L(R)_6_4,True
+Brainnetome,BN_036_A45r_R,36,A45r_R,Right rostral area 45,Frontal Lobe,"IFG, Inferior Frontal Gyrus",R,IFG_L(R)_6_4,True
+Brainnetome,BN_037_A44op_L,37,A44op_L,Left opercular area 44,Frontal Lobe,"IFG, Inferior Frontal Gyrus",L,IFG_L(R)_6_5,True
+Brainnetome,BN_038_A44op_R,38,A44op_R,Right opercular area 44,Frontal Lobe,"IFG, Inferior Frontal Gyrus",R,IFG_L(R)_6_5,True
+Brainnetome,BN_039_A44v_L,39,A44v_L,Left ventral area 44,Frontal Lobe,"IFG, Inferior Frontal Gyrus",L,IFG_L(R)_6_6,True
+Brainnetome,BN_040_A44v_R,40,A44v_R,Right ventral area 44,Frontal Lobe,"IFG, Inferior Frontal Gyrus",R,IFG_L(R)_6_6,True
+Brainnetome,BN_041_A14m_L,41,A14m_L,Left medial area 14,Frontal Lobe,"OrG, Orbital Gyrus",L,OrG_L(R)_6_1,True
+Brainnetome,BN_042_A14m_R,42,A14m_R,Right medial area 14,Frontal Lobe,"OrG, Orbital Gyrus",R,OrG_L(R)_6_1,True
+Brainnetome,BN_043_A1247o_L,43,A12/47o_L,Left orbital area 12/47,Frontal Lobe,"OrG, Orbital Gyrus",L,OrG_L(R)_6_2,True
+Brainnetome,BN_044_A1247o_R,44,A12/47o_R,Right orbital area 12/47,Frontal Lobe,"OrG, Orbital Gyrus",R,OrG_L(R)_6_2,True
+Brainnetome,BN_045_A11l_L,45,A11l_L,Left lateral area 11,Frontal Lobe,"OrG, Orbital Gyrus",L,OrG_L(R)_6_3,True
+Brainnetome,BN_046_A11l_R,46,A11l_R,Right lateral area 11,Frontal Lobe,"OrG, Orbital Gyrus",R,OrG_L(R)_6_3,True
+Brainnetome,BN_047_A11m_L,47,A11m_L,Left medial area 11,Frontal Lobe,"OrG, Orbital Gyrus",L,OrG_L(R)_6_4,True
+Brainnetome,BN_048_A11m_R,48,A11m_R,Right medial area 11,Frontal Lobe,"OrG, Orbital Gyrus",R,OrG_L(R)_6_4,True
+Brainnetome,BN_049_A13_L,49,A13_L,Left area 13,Frontal Lobe,"OrG, Orbital Gyrus",L,OrG_L(R)_6_5,True
+Brainnetome,BN_050_A13_R,50,A13_R,Right area 13,Frontal Lobe,"OrG, Orbital Gyrus",R,OrG_L(R)_6_5,True
+Brainnetome,BN_051_A1247l_L,51,A12/47l_L,Left lateral area 12/47,Frontal Lobe,"OrG, Orbital Gyrus",L,OrG_L(R)_6_6,True
+Brainnetome,BN_052_A1247l_R,52,A12/47l_R,Right lateral area 12/47,Frontal Lobe,"OrG, Orbital Gyrus",R,OrG_L(R)_6_6,True
+Brainnetome,BN_053_A4hf_L,53,A4hf_L,Left area 4(head and face region),Frontal Lobe,"PrG, Precentral Gyrus",L,PrG_L(R)_6_1,True
+Brainnetome,BN_054_A4hf_R,54,A4hf_R,Right area 4(head and face region),Frontal Lobe,"PrG, Precentral Gyrus",R,PrG_L(R)_6_1,True
+Brainnetome,BN_055_A6cdl_L,55,A6cdl_L,Left caudal dorsolateral area 6,Frontal Lobe,"PrG, Precentral Gyrus",L,PrG_L(R)_6_2,True
+Brainnetome,BN_056_A6cdl_R,56,A6cdl_R,Right caudal dorsolateral area 6,Frontal Lobe,"PrG, Precentral Gyrus",R,PrG_L(R)_6_2,True
+Brainnetome,BN_057_A4ul_L,57,A4ul_L,Left area 4(upper limb region),Frontal Lobe,"PrG, Precentral Gyrus",L,PrG_L(R)_6_3,True
+Brainnetome,BN_058_A4ul_R,58,A4ul_R,Right area 4(upper limb region),Frontal Lobe,"PrG, Precentral Gyrus",R,PrG_L(R)_6_3,True
+Brainnetome,BN_059_A4t_L,59,A4t_L,Left area 4(trunk region),Frontal Lobe,"PrG, Precentral Gyrus",L,PrG_L(R)_6_4,True
+Brainnetome,BN_060_A4t_R,60,A4t_R,Right area 4(trunk region),Frontal Lobe,"PrG, Precentral Gyrus",R,PrG_L(R)_6_4,True
+Brainnetome,BN_061_A4tl_L,61,A4tl_L,Left area 4(tongue and larynx region),Frontal Lobe,"PrG, Precentral Gyrus",L,PrG_L(R)_6_5,True
+Brainnetome,BN_062_A4tl_R,62,A4tl_R,Right area 4(tongue and larynx region),Frontal Lobe,"PrG, Precentral Gyrus",R,PrG_L(R)_6_5,True
+Brainnetome,BN_063_A6cvl_L,63,A6cvl_L,Left caudal ventrolateral area 6,Frontal Lobe,"PrG, Precentral Gyrus",L,PrG_L(R)_6_6,True
+Brainnetome,BN_064_A6cvl_R,64,A6cvl_R,Right caudal ventrolateral area 6,Frontal Lobe,"PrG, Precentral Gyrus",R,PrG_L(R)_6_6,True
+Brainnetome,BN_065_A123ll_L,65,A1/2/3ll_L,Left area1/2/3 (lower limb region),Frontal Lobe,"PCL, Paracentral Lobule",L,PCL_L(R)_2_1,True
+Brainnetome,BN_066_A123ll_R,66,A1/2/3ll_R,Right area1/2/3 (lower limb region),Frontal Lobe,"PCL, Paracentral Lobule",R,PCL_L(R)_2_1,True
+Brainnetome,BN_067_A4ll_L,67,A4ll_L,"Left area 4, (lower limb region)",Frontal Lobe,"PCL, Paracentral Lobule",L,PCL_L(R)_2_2,True
+Brainnetome,BN_068_A4ll_R,68,A4ll_R,"Right area 4, (lower limb region)",Frontal Lobe,"PCL, Paracentral Lobule",R,PCL_L(R)_2_2,True
+Brainnetome,BN_069_A38m_L,69,A38m_L,Left medial area 38,Temporal Lobe,"STG, Superior Temporal Gyrus",L,STG_L(R)_6_1,True
+Brainnetome,BN_070_A38m_R,70,A38m_R,Right medial area 38,Temporal Lobe,"STG, Superior Temporal Gyrus",R,STG_L(R)_6_1,True
+Brainnetome,BN_071_A4142_L,71,A41/42_L,Left area 41/42,Temporal Lobe,"STG, Superior Temporal Gyrus",L,STG_L(R)_6_2,True
+Brainnetome,BN_072_A4142_R,72,A41/42_R,Right area 41/42,Temporal Lobe,"STG, Superior Temporal Gyrus",R,STG_L(R)_6_2,True
+Brainnetome,BN_073_TE10TE12_L,73,TE1.0/TE1.2_L,Left TE1.0 and TE1.2,Temporal Lobe,"STG, Superior Temporal Gyrus",L,STG_L(R)_6_3,True
+Brainnetome,BN_074_TE10TE12_R,74,TE1.0/TE1.2_R,Right TE1.0 and TE1.2,Temporal Lobe,"STG, Superior Temporal Gyrus",R,STG_L(R)_6_3,True
+Brainnetome,BN_075_A22c_L,75,A22c_L,Left caudal area 22,Temporal Lobe,"STG, Superior Temporal Gyrus",L,STG_L(R)_6_4,True
+Brainnetome,BN_076_A22c_R,76,A22c_R,Right caudal area 22,Temporal Lobe,"STG, Superior Temporal Gyrus",R,STG_L(R)_6_4,True
+Brainnetome,BN_077_A38l_L,77,A38l_L,Left lateral area 38,Temporal Lobe,"STG, Superior Temporal Gyrus",L,STG_L(R)_6_5,True
+Brainnetome,BN_078_A38l_R,78,A38l_R,Right lateral area 38,Temporal Lobe,"STG, Superior Temporal Gyrus",R,STG_L(R)_6_5,True
+Brainnetome,BN_079_A22r_L,79,A22r_L,Left rostral area 22,Temporal Lobe,"STG, Superior Temporal Gyrus",L,STG_L(R)_6_6,True
+Brainnetome,BN_080_A22r_R,80,A22r_R,Right rostral area 22,Temporal Lobe,"STG, Superior Temporal Gyrus",R,STG_L(R)_6_6,True
+Brainnetome,BN_081_A21c_L,81,A21c_L,Left caudal area 21,Temporal Lobe,"MTG, Middle Temporal Gyrus",L,MTG_L(R)_4_1,True
+Brainnetome,BN_082_A21c_R,82,A21c_R,Right caudal area 21,Temporal Lobe,"MTG, Middle Temporal Gyrus",R,MTG_L(R)_4_1,True
+Brainnetome,BN_083_A21r_L,83,A21r_L,Left rostral area 21,Temporal Lobe,"MTG, Middle Temporal Gyrus",L,MTG_L(R)_4_2,True
+Brainnetome,BN_084_A21r_R,84,A21r_R,Right rostral area 21,Temporal Lobe,"MTG, Middle Temporal Gyrus",R,MTG_L(R)_4_2,True
+Brainnetome,BN_085_A37dl_L,85,A37dl_L,Left dorsolateral area37,Temporal Lobe,"MTG, Middle Temporal Gyrus",L,MTG_L(R)_4_3,True
+Brainnetome,BN_086_A37dl_R,86,A37dl_R,Right dorsolateral area37,Temporal Lobe,"MTG, Middle Temporal Gyrus",R,MTG_L(R)_4_3,True
+Brainnetome,BN_087_aSTS_L,87,aSTS_L,Left anterior superior temporal sulcus,Temporal Lobe,"MTG, Middle Temporal Gyrus",L,MTG_L(R)_4_4,True
+Brainnetome,BN_088_aSTS_R,88,aSTS_R,Right anterior superior temporal sulcus,Temporal Lobe,"MTG, Middle Temporal Gyrus",R,MTG_L(R)_4_4,True
+Brainnetome,BN_089_A20iv_L,89,A20iv_L,Left intermediate ventral area 20,Temporal Lobe,"ITG, Inferior Temporal Gyrus",L,ITG_L(R)_7_1,True
+Brainnetome,BN_090_A20iv_R,90,A20iv_R,Right intermediate ventral area 20,Temporal Lobe,"ITG, Inferior Temporal Gyrus",R,ITG_L(R)_7_1,True
+Brainnetome,BN_091_A37elv_L,91,A37elv_L,Left extreme lateroventral area37,Temporal Lobe,"ITG, Inferior Temporal Gyrus",L,ITG_L(R)_7_2,True
+Brainnetome,BN_092_A37elv_R,92,A37elv_R,Right extreme lateroventral area37,Temporal Lobe,"ITG, Inferior Temporal Gyrus",R,ITG_L(R)_7_2,True
+Brainnetome,BN_093_A20r_L,93,A20r_L,Left rostral area 20,Temporal Lobe,"ITG, Inferior Temporal Gyrus",L,ITG_L(R)_7_3,True
+Brainnetome,BN_094_A20r_R,94,A20r_R,Right rostral area 20,Temporal Lobe,"ITG, Inferior Temporal Gyrus",R,ITG_L(R)_7_3,True
+Brainnetome,BN_095_A20il_L,95,A20il_L,Left intermediate lateral area 20,Temporal Lobe,"ITG, Inferior Temporal Gyrus",L,ITG_L(R)_7_4,True
+Brainnetome,BN_096_A20il_R,96,A20il_R,Right intermediate lateral area 20,Temporal Lobe,"ITG, Inferior Temporal Gyrus",R,ITG_L(R)_7_4,True
+Brainnetome,BN_097_A37vl_L,97,A37vl_L,Left ventrolateral area 37,Temporal Lobe,"ITG, Inferior Temporal Gyrus",L,ITG_L(R)_7_5,True
+Brainnetome,BN_098_A37vl_R,98,A37vl_R,Right ventrolateral area 37,Temporal Lobe,"ITG, Inferior Temporal Gyrus",R,ITG_L(R)_7_5,True
+Brainnetome,BN_099_A20cl_L,99,A20cl_L,Left caudolateral of area 20,Temporal Lobe,"ITG, Inferior Temporal Gyrus",L,ITG_L(R)_7_6,True
+Brainnetome,BN_100_A20cl_R,100,A20cl_R,Right caudolateral of area 20,Temporal Lobe,"ITG, Inferior Temporal Gyrus",R,ITG_L(R)_7_6,True
+Brainnetome,BN_101_A20cv_L,101,A20cv_L,Left caudoventral of area 20,Temporal Lobe,"ITG, Inferior Temporal Gyrus",L,ITG_L(R)_7_7,True
+Brainnetome,BN_102_A20cv_R,102,A20cv_R,Right caudoventral of area 20,Temporal Lobe,"ITG, Inferior Temporal Gyrus",R,ITG_L(R)_7_7,True
+Brainnetome,BN_103_A20rv_L,103,A20rv_L,Left rostroventral area 20,Temporal Lobe,"FuG, Fusiform Gyrus",L,FuG_L(R)_3_1,True
+Brainnetome,BN_104_A20rv_R,104,A20rv_R,Right rostroventral area 20,Temporal Lobe,"FuG, Fusiform Gyrus",R,FuG_L(R)_3_1,True
+Brainnetome,BN_105_A37mv_L,105,A37mv_L,Left medioventral area37,Temporal Lobe,"FuG, Fusiform Gyrus",L,FuG_L(R)_3_2,True
+Brainnetome,BN_106_A37mv_R,106,A37mv_R,Right medioventral area37,Temporal Lobe,"FuG, Fusiform Gyrus",R,FuG_L(R)_3_2,True
+Brainnetome,BN_107_A37lv_L,107,A37lv_L,Left lateroventral area37,Temporal Lobe,"FuG, Fusiform Gyrus",L,FuG_L(R)_3_3,True
+Brainnetome,BN_108_A37lv_R,108,A37lv_R,Right lateroventral area37,Temporal Lobe,"FuG, Fusiform Gyrus",R,FuG_L(R)_3_3,True
+Brainnetome,BN_109_A3536r_L,109,A35/36r_L,Left rostral area 35/36,Temporal Lobe,"PhG, Parahippocampal Gyrus",L,PhG_L(R)_6_1,True
+Brainnetome,BN_110_A3536r_R,110,A35/36r_R,Right rostral area 35/36,Temporal Lobe,"PhG, Parahippocampal Gyrus",R,PhG_L(R)_6_1,True
+Brainnetome,BN_111_A3536c_L,111,A35/36c_L,Left caudal area 35/36,Temporal Lobe,"PhG, Parahippocampal Gyrus",L,PhG_L(R)_6_2,True
+Brainnetome,BN_112_A3536c_R,112,A35/36c_R,Right caudal area 35/36,Temporal Lobe,"PhG, Parahippocampal Gyrus",R,PhG_L(R)_6_2,True
+Brainnetome,BN_113_TL_L,113,TL_L,"Left area TL (lateral PPHC, posterior parahippocampal gyrus)",Temporal Lobe,"PhG, Parahippocampal Gyrus",L,PhG_L(R)_6_3,True
+Brainnetome,BN_114_TL_R,114,TL_R,"Right area TL (lateral PPHC, posterior parahippocampal gyrus)",Temporal Lobe,"PhG, Parahippocampal Gyrus",R,PhG_L(R)_6_3,True
+Brainnetome,BN_115_A2834_L,115,A28/34_L,"Left area 28/34 (EC, entorhinal cortex)",Temporal Lobe,"PhG, Parahippocampal Gyrus",L,PhG_L(R)_6_4,True
+Brainnetome,BN_116_A2834_R,116,A28/34_R,"Right area 28/34 (EC, entorhinal cortex)",Temporal Lobe,"PhG, Parahippocampal Gyrus",R,PhG_L(R)_6_4,True
+Brainnetome,BN_117_TI_L,117,TI_L,Left area TI(temporal agranular insular cortex),Temporal Lobe,"PhG, Parahippocampal Gyrus",L,PhG_L(R)_6_5,True
+Brainnetome,BN_118_TI_R,118,TI_R,Right area TI(temporal agranular insular cortex),Temporal Lobe,"PhG, Parahippocampal Gyrus",R,PhG_L(R)_6_5,True
+Brainnetome,BN_119_TH_L,119,TH_L,Left area TH (medial PPHC),Temporal Lobe,"PhG, Parahippocampal Gyrus",L,PhG_L(R)_6_6,True
+Brainnetome,BN_120_TH_R,120,TH_R,Right area TH (medial PPHC),Temporal Lobe,"PhG, Parahippocampal Gyrus",R,PhG_L(R)_6_6,True
+Brainnetome,BN_121_rpSTS_L,121,rpSTS_L,Left rostroposterior superior temporal sulcus,Temporal Lobe,"pSTS, posterior Superior Temporal Sulcus",L,pSTS_L(R)_2_1,True
+Brainnetome,BN_122_rpSTS_R,122,rpSTS_R,Right rostroposterior superior temporal sulcus,Temporal Lobe,"pSTS, posterior Superior Temporal Sulcus",R,pSTS_L(R)_2_1,True
+Brainnetome,BN_123_cpSTS_L,123,cpSTS_L,Left caudoposterior superior temporal sulcus,Temporal Lobe,"pSTS, posterior Superior Temporal Sulcus",L,pSTS_L(R)_2_2,True
+Brainnetome,BN_124_cpSTS_R,124,cpSTS_R,Right caudoposterior superior temporal sulcus,Temporal Lobe,"pSTS, posterior Superior Temporal Sulcus",R,pSTS_L(R)_2_2,True
+Brainnetome,BN_125_A7r_L,125,A7r_L,Left rostral area 7,Parietal Lobe,"SPL, Superior Parietal Lobule",L,SPL_L(R)_5_1,True
+Brainnetome,BN_126_A7r_R,126,A7r_R,Right rostral area 7,Parietal Lobe,"SPL, Superior Parietal Lobule",R,SPL_L(R)_5_1,True
+Brainnetome,BN_127_A7c_L,127,A7c_L,Left caudal area 7,Parietal Lobe,"SPL, Superior Parietal Lobule",L,SPL_L(R)_5_2,True
+Brainnetome,BN_128_A7c_R,128,A7c_R,Right caudal area 7,Parietal Lobe,"SPL, Superior Parietal Lobule",R,SPL_L(R)_5_2,True
+Brainnetome,BN_129_A5l_L,129,A5l_L,Left lateral area 5,Parietal Lobe,"SPL, Superior Parietal Lobule",L,SPL_L(R)_5_3,True
+Brainnetome,BN_130_A5l_R,130,A5l_R,Right lateral area 5,Parietal Lobe,"SPL, Superior Parietal Lobule",R,SPL_L(R)_5_3,True
+Brainnetome,BN_131_A7pc_L,131,A7pc_L,Left postcentral area 7,Parietal Lobe,"SPL, Superior Parietal Lobule",L,SPL_L(R)_5_4,True
+Brainnetome,BN_132_A7pc_R,132,A7pc_R,Right postcentral area 7,Parietal Lobe,"SPL, Superior Parietal Lobule",R,SPL_L(R)_5_4,True
+Brainnetome,BN_133_A7ip_L,133,A7ip_L,Left intraparietal area 7(hIP3),Parietal Lobe,"SPL, Superior Parietal Lobule",L,SPL_L(R)_5_5,True
+Brainnetome,BN_134_A7ip_R,134,A7ip_R,Right intraparietal area 7(hIP3),Parietal Lobe,"SPL, Superior Parietal Lobule",R,SPL_L(R)_5_5,True
+Brainnetome,BN_135_A39c_L,135,A39c_L,Left caudal area 39(PGp),Parietal Lobe,"IPL, Inferior Parietal Lobule",L,IPL_L(R)_6_1,True
+Brainnetome,BN_136_A39c_R,136,A39c_R,Right caudal area 39(PGp),Parietal Lobe,"IPL, Inferior Parietal Lobule",R,IPL_L(R)_6_1,True
+Brainnetome,BN_137_A39rd_L,137,A39rd_L,Left rostrodorsal area 39(Hip3),Parietal Lobe,"IPL, Inferior Parietal Lobule",L,IPL_L(R)_6_2,True
+Brainnetome,BN_138_A39rd_R,138,A39rd_R,Right rostrodorsal area 39(Hip3),Parietal Lobe,"IPL, Inferior Parietal Lobule",R,IPL_L(R)_6_2,True
+Brainnetome,BN_139_A40rd_L,139,A40rd_L,Left rostrodorsal area 40(PFt),Parietal Lobe,"IPL, Inferior Parietal Lobule",L,IPL_L(R)_6_3,True
+Brainnetome,BN_140_A40rd_R,140,A40rd_R,Right rostrodorsal area 40(PFt),Parietal Lobe,"IPL, Inferior Parietal Lobule",R,IPL_L(R)_6_3,True
+Brainnetome,BN_141_A40c_L,141,A40c_L,Left caudal area 40(PFm),Parietal Lobe,"IPL, Inferior Parietal Lobule",L,IPL_L(R)_6_4,True
+Brainnetome,BN_142_A40c_R,142,A40c_R,Right caudal area 40(PFm),Parietal Lobe,"IPL, Inferior Parietal Lobule",R,IPL_L(R)_6_4,True
+Brainnetome,BN_143_A39rv_L,143,A39rv_L,Left rostroventral area 39(PGa),Parietal Lobe,"IPL, Inferior Parietal Lobule",L,IPL_L(R)_6_5,True
+Brainnetome,BN_144_A39rv_R,144,A39rv_R,Right rostroventral area 39(PGa),Parietal Lobe,"IPL, Inferior Parietal Lobule",R,IPL_L(R)_6_5,True
+Brainnetome,BN_145_A40rv_L,145,A40rv_L,Left rostroventral area 40(PFop),Parietal Lobe,"IPL, Inferior Parietal Lobule",L,IPL_L(R)_6_6,True
+Brainnetome,BN_146_A40rv_R,146,A40rv_R,Right rostroventral area 40(PFop),Parietal Lobe,"IPL, Inferior Parietal Lobule",R,IPL_L(R)_6_6,True
+Brainnetome,BN_147_A7m_L,147,A7m_L,Left medial area 7(PEp),Parietal Lobe,"Pcun, Precuneus",L,PCun_L(R)_4_1,True
+Brainnetome,BN_148_A7m_R,148,A7m_R,Right medial area 7(PEp),Parietal Lobe,"Pcun, Precuneus",R,PCun_L(R)_4_1,True
+Brainnetome,BN_149_A5m_L,149,A5m_L,Left medial area 5(PEm),Parietal Lobe,"Pcun, Precuneus",L,PCun_L(R)_4_2,True
+Brainnetome,BN_150_A5m_R,150,A5m_R,Right medial area 5(PEm),Parietal Lobe,"Pcun, Precuneus",R,PCun_L(R)_4_2,True
+Brainnetome,BN_151_dmPOS_L,151,dmPOS_L,Left dorsomedial parietooccipital  sulcus(PEr),Parietal Lobe,"Pcun, Precuneus",L,PCun_L(R)_4_3,True
+Brainnetome,BN_152_dmPOS_R,152,dmPOS_R,Right dorsomedial parietooccipital  sulcus(PEr),Parietal Lobe,"Pcun, Precuneus",R,PCun_L(R)_4_3,True
+Brainnetome,BN_153_A31_L,153,A31_L,Left area 31 (Lc1),Parietal Lobe,"Pcun, Precuneus",L,PCun_L(R)_4_4,True
+Brainnetome,BN_154_A31_R,154,A31_R,Right area 31 (Lc1),Parietal Lobe,"Pcun, Precuneus",R,PCun_L(R)_4_4,True
+Brainnetome,BN_155_A123ulhf_L,155,A1/2/3ulhf_L,"Left area 1/2/3(upper limb, head and face region)",Parietal Lobe,"PoG, Postcentral Gyrus",L,PoG_L(R)_4_1,True
+Brainnetome,BN_156_A123ulhf_R,156,A1/2/3ulhf_R,"Right area 1/2/3(upper limb, head and face region)",Parietal Lobe,"PoG, Postcentral Gyrus",R,PoG_L(R)_4_1,True
+Brainnetome,BN_157_A123tonIa_L,157,A1/2/3tonIa_L,Left area 1/2/3(tongue and larynx region),Parietal Lobe,"PoG, Postcentral Gyrus",L,PoG_L(R)_4_2,True
+Brainnetome,BN_158_A123tonIa_R,158,A1/2/3tonIa_R,Right area 1/2/3(tongue and larynx region),Parietal Lobe,"PoG, Postcentral Gyrus",R,PoG_L(R)_4_2,True
+Brainnetome,BN_159_A2_L,159,A2_L,Left area 2,Parietal Lobe,"PoG, Postcentral Gyrus",L,PoG_L(R)_4_3,True
+Brainnetome,BN_160_A2_R,160,A2_R,Right area 2,Parietal Lobe,"PoG, Postcentral Gyrus",R,PoG_L(R)_4_3,True
+Brainnetome,BN_161_A123tru_L,161,A1/2/3tru_L,Left area1/2/3(trunk region),Parietal Lobe,"PoG, Postcentral Gyrus",L,PoG_L(R)_4_4,True
+Brainnetome,BN_162_A123tru_R,162,A1/2/3tru_R,Right area1/2/3(trunk region),Parietal Lobe,"PoG, Postcentral Gyrus",R,PoG_L(R)_4_4,True
+Brainnetome,BN_163_G_L,163,G_L,Left hypergranular insula,Insular Lobe,"INS, Insular Gyrus",L,INS_L(R)_6_1,True
+Brainnetome,BN_164_G_R,164,G_R,Right hypergranular insula,Insular Lobe,"INS, Insular Gyrus",R,INS_L(R)_6_1,True
+Brainnetome,BN_165_vIa_L,165,vIa_L,Left ventral agranular insula,Insular Lobe,"INS, Insular Gyrus",L,INS_L(R)_6_2,True
+Brainnetome,BN_166_vIa_R,166,vIa_R,Right ventral agranular insula,Insular Lobe,"INS, Insular Gyrus",R,INS_L(R)_6_2,True
+Brainnetome,BN_167_dIa_L,167,dIa_L,Left dorsal agranular insula,Insular Lobe,"INS, Insular Gyrus",L,INS_L(R)_6_3,True
+Brainnetome,BN_168_dIa_R,168,dIa_R,Right dorsal agranular insula,Insular Lobe,"INS, Insular Gyrus",R,INS_L(R)_6_3,True
+Brainnetome,BN_169_vIdvIg_L,169,vId/vIg_L,Left ventral dysgranular and granular insula,Insular Lobe,"INS, Insular Gyrus",L,INS_L(R)_6_4,True
+Brainnetome,BN_170_vIdvIg_R,170,vId/vIg_R,Right ventral dysgranular and granular insula,Insular Lobe,"INS, Insular Gyrus",R,INS_L(R)_6_4,True
+Brainnetome,BN_171_dIg_L,171,dIg_L,Left dorsal granular insula,Insular Lobe,"INS, Insular Gyrus",L,INS_L(R)_6_5,True
+Brainnetome,BN_172_dIg_R,172,dIg_R,Right dorsal granular insula,Insular Lobe,"INS, Insular Gyrus",R,INS_L(R)_6_5,True
+Brainnetome,BN_173_dId_L,173,dId_L,Left dorsal dysgranular insula,Insular Lobe,"INS, Insular Gyrus",L,INS_L(R)_6_6,True
+Brainnetome,BN_174_dId_R,174,dId_R,Right dorsal dysgranular insula,Insular Lobe,"INS, Insular Gyrus",R,INS_L(R)_6_6,True
+Brainnetome,BN_175_A23d_L,175,A23d_L,Left dorsal area 23,Limbic Lobe,"CG, Cingulate Gyrus",L,CG_L(R)_7_1,True
+Brainnetome,BN_176_A23d_R,176,A23d_R,Right dorsal area 23,Limbic Lobe,"CG, Cingulate Gyrus",R,CG_L(R)_7_1,True
+Brainnetome,BN_177_A24rv_L,177,A24rv_L,Left rostroventral area 24,Limbic Lobe,"CG, Cingulate Gyrus",L,CG_L(R)_7_2,True
+Brainnetome,BN_178_A24rv_R,178,A24rv_R,Right rostroventral area 24,Limbic Lobe,"CG, Cingulate Gyrus",R,CG_L(R)_7_2,True
+Brainnetome,BN_179_A32p_L,179,A32p_L,Left pregenual area 32,Limbic Lobe,"CG, Cingulate Gyrus",L,CG_L(R)_7_3,True
+Brainnetome,BN_180_A32p_R,180,A32p_R,Right pregenual area 32,Limbic Lobe,"CG, Cingulate Gyrus",R,CG_L(R)_7_3,True
+Brainnetome,BN_181_A23v_L,181,A23v_L,Left ventral area 23,Limbic Lobe,"CG, Cingulate Gyrus",L,CG_L(R)_7_4,True
+Brainnetome,BN_182_A23v_R,182,A23v_R,Right ventral area 23,Limbic Lobe,"CG, Cingulate Gyrus",R,CG_L(R)_7_4,True
+Brainnetome,BN_183_A24cd_L,183,A24cd_L,Left caudodorsal area 24,Limbic Lobe,"CG, Cingulate Gyrus",L,CG_L(R)_7_5,True
+Brainnetome,BN_184_A24cd_R,184,A24cd_R,Right caudodorsal area 24,Limbic Lobe,"CG, Cingulate Gyrus",R,CG_L(R)_7_5,True
+Brainnetome,BN_185_A23c_L,185,A23c_L,Left caudal area 23,Limbic Lobe,"CG, Cingulate Gyrus",L,CG_L(R)_7_6,True
+Brainnetome,BN_186_A23c_R,186,A23c_R,Right caudal area 23,Limbic Lobe,"CG, Cingulate Gyrus",R,CG_L(R)_7_6,True
+Brainnetome,BN_187_A32sg_L,187,A32sg_L,Left subgenual area 32,Limbic Lobe,"CG, Cingulate Gyrus",L,CG_L(R)_7_7,True
+Brainnetome,BN_188_A32sg_R,188,A32sg_R,Right subgenual area 32,Limbic Lobe,"CG, Cingulate Gyrus",R,CG_L(R)_7_7,True
+Brainnetome,BN_189_cLinG_L,189,cLinG_L,Left caudal lingual gyrus,Occipital Lobe,"MVOcC, MedioVentral Occipital Cortex",L,MVOcC _L(R)_5_1,True
+Brainnetome,BN_190_cLinG_R,190,cLinG_R,Right caudal lingual gyrus,Occipital Lobe,"MVOcC, MedioVentral Occipital Cortex",R,MVOcC _L(R)_5_1,True
+Brainnetome,BN_191_rCunG_L,191,rCunG_L,Left rostral cuneus gyrus,Occipital Lobe,"MVOcC, MedioVentral Occipital Cortex",L,MVOcC _L(R)_5_2,True
+Brainnetome,BN_192_rCunG_R,192,rCunG_R,Right rostral cuneus gyrus,Occipital Lobe,"MVOcC, MedioVentral Occipital Cortex",R,MVOcC _L(R)_5_2,True
+Brainnetome,BN_193_cCunG_L,193,cCunG_L,Left caudal cuneus gyrus,Occipital Lobe,"MVOcC, MedioVentral Occipital Cortex",L,MVOcC _L(R)_5_3,True
+Brainnetome,BN_194_cCunG_R,194,cCunG_R,Right caudal cuneus gyrus,Occipital Lobe,"MVOcC, MedioVentral Occipital Cortex",R,MVOcC _L(R)_5_3,True
+Brainnetome,BN_195_rLinG_L,195,rLinG_L,Left rostral lingual gyrus,Occipital Lobe,"MVOcC, MedioVentral Occipital Cortex",L,MVOcC _L(R)_5_4,True
+Brainnetome,BN_196_rLinG_R,196,rLinG_R,Right rostral lingual gyrus,Occipital Lobe,"MVOcC, MedioVentral Occipital Cortex",R,MVOcC _L(R)_5_4,True
+Brainnetome,BN_197_vmPOS_L,197,vmPOS_L,Left ventromedial parietooccipital sulcus,Occipital Lobe,"MVOcC, MedioVentral Occipital Cortex",L,MVOcC _L(R)_5_5,True
+Brainnetome,BN_198_vmPOS_R,198,vmPOS_R,Right ventromedial parietooccipital sulcus,Occipital Lobe,"MVOcC, MedioVentral Occipital Cortex",R,MVOcC _L(R)_5_5,True
+Brainnetome,BN_199_mOccG_L,199,mOccG_L,Left middle occipital gyrus,Occipital Lobe,"LOcC, lateral Occipital Cortex",L,LOcC_L(R)_4_1,True
+Brainnetome,BN_200_mOccG_R,200,mOccG_R,Right middle occipital gyrus,Occipital Lobe,"LOcC, lateral Occipital Cortex",R,LOcC_L(R)_4_1,True
+Brainnetome,BN_201_V5MT_L,201,V5/MT+_L,Left area V5/MT+,Occipital Lobe,"LOcC, lateral Occipital Cortex",L,LOcC _L(R)_4_2,True
+Brainnetome,BN_202_V5MT_R,202,V5/MT+_R,Right area V5/MT+,Occipital Lobe,"LOcC, lateral Occipital Cortex",R,LOcC _L(R)_4_2,True
+Brainnetome,BN_203_OPC_L,203,OPC_L,Left occipital polar cortex,Occipital Lobe,"LOcC, lateral Occipital Cortex",L,LOcC _L(R)_4_3,True
+Brainnetome,BN_204_OPC_R,204,OPC_R,Right occipital polar cortex,Occipital Lobe,"LOcC, lateral Occipital Cortex",R,LOcC _L(R)_4_3,True
+Brainnetome,BN_205_iOccG_L,205,iOccG_L,Left inferior occipital gyrus,Occipital Lobe,"LOcC, lateral Occipital Cortex",L,LOcC_L(R)_4_4,True
+Brainnetome,BN_206_iOccG_R,206,iOccG_R,Right inferior occipital gyrus,Occipital Lobe,"LOcC, lateral Occipital Cortex",R,LOcC_L(R)_4_4,True
+Brainnetome,BN_207_msOccG_L,207,msOccG_L,Left medial superior occipital gyrus,Occipital Lobe,"LOcC, lateral Occipital Cortex",L,LOcC _L(R)_2_1,True
+Brainnetome,BN_208_msOccG_R,208,msOccG_R,Right medial superior occipital gyrus,Occipital Lobe,"LOcC, lateral Occipital Cortex",R,LOcC _L(R)_2_1,True
+Brainnetome,BN_209_lsOccG_L,209,lsOccG_L,Left lateral superior occipital gyrus,Occipital Lobe,"LOcC, lateral Occipital Cortex",L,LOcC _L(R)_2_2,True
+Brainnetome,BN_210_lsOccG_R,210,lsOccG_R,Right lateral superior occipital gyrus,Occipital Lobe,"LOcC, lateral Occipital Cortex",R,LOcC _L(R)_2_2,True
+Brainnetome,BN_211_mAmyg_L,211,mAmyg_L,Left medial amygdala,Subcortical Nuclei,"Amyg, Amygdala",L,Amyg_L(R)_2_1,False
+Brainnetome,BN_212_mAmyg_R,212,mAmyg_R,Right medial amygdala,Subcortical Nuclei,"Amyg, Amygdala",R,Amyg_L(R)_2_1,False
+Brainnetome,BN_213_lAmyg_L,213,lAmyg_L,Left lateral amygdala,Subcortical Nuclei,"Amyg, Amygdala",L,Amyg_L(R)_2_2,False
+Brainnetome,BN_214_lAmyg_R,214,lAmyg_R,Right lateral amygdala,Subcortical Nuclei,"Amyg, Amygdala",R,Amyg_L(R)_2_2,False
+Brainnetome,BN_215_rHipp_L,215,rHipp_L,Left rostral hippocampus,Subcortical Nuclei,"Hipp, Hippocampus",L,Hipp_L(R)_2_1,False
+Brainnetome,BN_216_rHipp_R,216,rHipp_R,Right rostral hippocampus,Subcortical Nuclei,"Hipp, Hippocampus",R,Hipp_L(R)_2_1,False
+Brainnetome,BN_217_cHipp_L,217,cHipp_L,Left caudal hippocampus,Subcortical Nuclei,"Hipp, Hippocampus",L,Hipp_L(R)_2_2,False
+Brainnetome,BN_218_cHipp_R,218,cHipp_R,Right caudal hippocampus,Subcortical Nuclei,"Hipp, Hippocampus",R,Hipp_L(R)_2_2,False
+Brainnetome,BN_219_vCa_L,219,vCa_L,Left ventral caudate,Subcortical Nuclei,"BG, Basal Ganglia",L,BG_L(R)_6_1,False
+Brainnetome,BN_220_vCa_R,220,vCa_R,Right ventral caudate,Subcortical Nuclei,"BG, Basal Ganglia",R,BG_L(R)_6_1,False
+Brainnetome,BN_221_GP_L,221,GP_L,Left globus pallidus,Subcortical Nuclei,"BG, Basal Ganglia",L,BG_L(R)_6_2,False
+Brainnetome,BN_222_GP_R,222,GP_R,Right globus pallidus,Subcortical Nuclei,"BG, Basal Ganglia",R,BG_L(R)_6_2,False
+Brainnetome,BN_223_NAC_L,223,NAC_L,Left nucleus accumbens,Subcortical Nuclei,"BG, Basal Ganglia",L,BG_L(R)_6_3,False
+Brainnetome,BN_224_NAC_R,224,NAC_R,Right nucleus accumbens,Subcortical Nuclei,"BG, Basal Ganglia",R,BG_L(R)_6_3,False
+Brainnetome,BN_225_vmPu_L,225,vmPu_L,Left ventromedial putamen,Subcortical Nuclei,"BG, Basal Ganglia",L,BG_L(R)_6_4,False
+Brainnetome,BN_226_vmPu_R,226,vmPu_R,Right ventromedial putamen,Subcortical Nuclei,"BG, Basal Ganglia",R,BG_L(R)_6_4,False
+Brainnetome,BN_227_dCa_L,227,dCa_L,Left dorsal caudate,Subcortical Nuclei,"BG, Basal Ganglia",L,BG_L(R)_6_5,False
+Brainnetome,BN_228_dCa_R,228,dCa_R,Right dorsal caudate,Subcortical Nuclei,"BG, Basal Ganglia",R,BG_L(R)_6_5,False
+Brainnetome,BN_229_dlPu_L,229,dlPu_L,Left dorsolateral putamen,Subcortical Nuclei,"BG, Basal Ganglia",L,BG_L(R)_6_6,False
+Brainnetome,BN_230_dlPu_R,230,dlPu_R,Right dorsolateral putamen,Subcortical Nuclei,"BG, Basal Ganglia",R,BG_L(R)_6_6,False
+Brainnetome,BN_231_mPFtha_L,231,mPFtha_L,Left medial pre-frontal thalamus,Subcortical Nuclei,"Tha, Thalamus",L,Tha_L(R)_8_1,False
+Brainnetome,BN_232_mPFtha_R,232,mPFtha_R,Right medial pre-frontal thalamus,Subcortical Nuclei,"Tha, Thalamus",R,Tha_L(R)_8_1,False
+Brainnetome,BN_233_mPMtha_L,233,mPMtha_L,Left pre-motor thalamus,Subcortical Nuclei,"Tha, Thalamus",L,Tha_L(R)_8_2,False
+Brainnetome,BN_234_mPMtha_R,234,mPMtha_R,Right pre-motor thalamus,Subcortical Nuclei,"Tha, Thalamus",R,Tha_L(R)_8_2,False
+Brainnetome,BN_235_Stha_L,235,Stha_L,Left sensory thalamus,Subcortical Nuclei,"Tha, Thalamus",L,Tha_L(R)_8_3,False
+Brainnetome,BN_236_Stha_R,236,Stha_R,Right sensory thalamus,Subcortical Nuclei,"Tha, Thalamus",R,Tha_L(R)_8_3,False
+Brainnetome,BN_237_rTtha_L,237,rTtha_L,Left rostral temporal thalamus,Subcortical Nuclei,"Tha, Thalamus",L,Tha_L(R)_8_4,False
+Brainnetome,BN_238_rTtha_R,238,rTtha_R,Right rostral temporal thalamus,Subcortical Nuclei,"Tha, Thalamus",R,Tha_L(R)_8_4,False
+Brainnetome,BN_239_PPtha_L,239,PPtha_L,Left posterior parietal thalamus,Subcortical Nuclei,"Tha, Thalamus",L,Tha_L(R)_8_5,False
+Brainnetome,BN_240_PPtha_R,240,PPtha_R,Right posterior parietal thalamus,Subcortical Nuclei,"Tha, Thalamus",R,Tha_L(R)_8_5,False
+Brainnetome,BN_241_Otha_L,241,Otha_L,Left occipital thalamus,Subcortical Nuclei,"Tha, Thalamus",L,Tha_L(R)_8_6,False
+Brainnetome,BN_242_Otha_R,242,Otha_R,Right occipital thalamus,Subcortical Nuclei,"Tha, Thalamus",R,Tha_L(R)_8_6,False
+Brainnetome,BN_243_cTtha_L,243,cTtha_L,Left caudal temporal thalamus,Subcortical Nuclei,"Tha, Thalamus",L,Tha_L(R)_8_7,False
+Brainnetome,BN_244_cTtha_R,244,cTtha_R,Right caudal temporal thalamus,Subcortical Nuclei,"Tha, Thalamus",R,Tha_L(R)_8_7,False
+Brainnetome,BN_245_lPFtha_L,245,lPFtha_L,Left lateral pre-frontal thalamus,Subcortical Nuclei,"Tha, Thalamus",L,Tha_L(R)_8_8,False
+Brainnetome,BN_246_lPFtha_R,246,lPFtha_R,Right lateral pre-frontal thalamus,Subcortical Nuclei,"Tha, Thalamus",R,Tha_L(R)_8_8,False
+BodyParts3D,cerebellum_L__FJ1781,FJ1781,cerebellum,Left cerebellum,CEREBELLUM,cerebellum,L,FMA67944,True
+BodyParts3D,cerebellum_R__FJ1830,FJ1830,cerebellum,Right cerebellum,CEREBELLUM,cerebellum,R,FMA67944,True
+BodyParts3D,brachium_of_left_inferior_colliculus__FJ1761,FJ1761,brachium of left inferior colliculus,Brachium of left inferior colliculus,BRAINSTEM,midbrain,L,FMA73464,True
+BodyParts3D,brachium_of_left_superior_colliculus__FJ1735,FJ1735,brachium of left superior colliculus,Brachium of left superior colliculus,BRAINSTEM,midbrain,L,FMA73462,True
+BodyParts3D,brachium_of_right_inferior_colliculus__FJ1809,FJ1809,brachium of right inferior colliculus,Brachium of right inferior colliculus,BRAINSTEM,midbrain,R,FMA73463,True
+BodyParts3D,brachium_of_right_superior_colliculus__FJ1736,FJ1736,brachium of right superior colliculus,Brachium of right superior colliculus,BRAINSTEM,midbrain,R,FMA73461,True
+BodyParts3D,left_inferior_colliculus__FJ1762,FJ1762,left inferior colliculus,Left inferior colliculus,BRAINSTEM,midbrain,L,FMA73435,True
+BodyParts3D,left_superior_colliculus__FJ1779,FJ1779,left superior colliculus,Left superior colliculus,BRAINSTEM,midbrain,L,FMA73423,True
+BodyParts3D,medulla_oblongata_L__FJ1769,FJ1769,medulla oblongata,Left medulla oblongata,BRAINSTEM,medulla_oblongata,L,"FMA61998,FMA62004",True
+BodyParts3D,medulla_oblongata_R__FJ1831,FJ1831,medulla oblongata,Right medulla oblongata,BRAINSTEM,medulla_oblongata,R,"FMA61998,FMA62004",True
+BodyParts3D,midbrain_L__FJ1770,FJ1770,midbrain,Left midbrain,BRAINSTEM,midbrain,L,"FMA61815,FMA61993",True
+BodyParts3D,midbrain_R__FJ1817,FJ1817,midbrain,Right midbrain,BRAINSTEM,midbrain,R,"FMA61815,FMA61993",True
+BodyParts3D,peduncle_of_midbrain_L__FJ1774,FJ1774,peduncle of midbrain,Left peduncle of midbrain,BRAINSTEM,midbrain,L,"FMA62394,FMA83860",True
+BodyParts3D,peduncle_of_midbrain_R__FJ1821,FJ1821,peduncle of midbrain,Right peduncle of midbrain,BRAINSTEM,midbrain,R,"FMA62394,FMA83860",True
+BodyParts3D,pons_L__FJ1775,FJ1775,pons,Left pons,BRAINSTEM,pons,L,"FMA67942,FMA67943",True
+BodyParts3D,pons_R__FJ1822,FJ1822,pons,Right pons,BRAINSTEM,pons,R,"FMA67942,FMA67943",True
+BodyParts3D,right_inferior_colliculus__FJ1810,FJ1810,right inferior colliculus,Right inferior colliculus,BRAINSTEM,midbrain,R,FMA73434,True
+BodyParts3D,right_superior_colliculus__FJ1826,FJ1826,right superior colliculus,Right superior colliculus,BRAINSTEM,midbrain,R,FMA73422,True
+BodyParts3D,gray_matter_of_hypothalamus_L__FJ1768,FJ1768,gray matter of hypothalamus,Left gray matter of hypothalamus,SUBCORTICAL_STRUCTURES,deep_gray_matter,L,"FMA74877,FMA83912,FMA83915",True
+BodyParts3D,gray_matter_of_hypothalamus_R__FJ1815,FJ1815,gray matter of hypothalamus,Right gray matter of hypothalamus,SUBCORTICAL_STRUCTURES,deep_gray_matter,R,"FMA74877,FMA83912,FMA83915",True
+BodyParts3D,habenula__FJ1743,FJ1743,habenula,Habenula,SUBCORTICAL_STRUCTURES,deep_gray_matter,,FMA62032,True
+BodyParts3D,hypothalamus_L__FJ1760,FJ1760,hypothalamus,Left hypothalamus,SUBCORTICAL_STRUCTURES,deep_gray_matter,L,FMA62008,True
+BodyParts3D,hypothalamus_R__FJ1808,FJ1808,hypothalamus,Right hypothalamus,SUBCORTICAL_STRUCTURES,deep_gray_matter,R,FMA62008,True
+BodyParts3D,left_amygdala__FJ1753,FJ1753,left amygdala,Left amygdala,SUBCORTICAL_STRUCTURES,deep_gray_matter,L,FMA72833,True
+BodyParts3D,left_caudate_nucleus__FJ1754,FJ1754,left caudate nucleus,Left caudate nucleus,SUBCORTICAL_STRUCTURES,deep_gray_matter,L,FMA72827,True
+BodyParts3D,left_globus_pallidus__FJ1757,FJ1757,left globus pallidus,Left globus pallidus,SUBCORTICAL_STRUCTURES,deep_gray_matter,L,FMA72831,True
+BodyParts3D,left_hippocampus__FJ1759,FJ1759,left hippocampus,Left hippocampus,SUBCORTICAL_STRUCTURES,hippocampus,L,"FMA242611,FMA261141,FMA72714",True
+BodyParts3D,left_lateral_geniculate_body__FJ1766,FJ1766,left lateral geniculate body,Left lateral geniculate body,SUBCORTICAL_STRUCTURES,deep_gray_matter,L,FMA73304,True
+BodyParts3D,left_medial_geniculate_body__FJ1816M,FJ1816M,left medial geniculate body,Left medial geniculate body,SUBCORTICAL_STRUCTURES,deep_gray_matter,L,FMA73310,True
+BodyParts3D,left_putamen__FJ1776,FJ1776,left putamen,Left putamen,SUBCORTICAL_STRUCTURES,deep_gray_matter,L,FMA72829,True
+BodyParts3D,left_stria_medullaris_of_thalamus__FJ1777,FJ1777,left stria medullaris of thalamus,Left stria medullaris of thalamus,SUBCORTICAL_STRUCTURES,deep_gray_matter,L,FMA73414,True
+BodyParts3D,left_thalamus__FJ1782,FJ1782,left thalamus,Left thalamus,SUBCORTICAL_STRUCTURES,deep_gray_matter,L,FMA258716,True
+BodyParts3D,pineal_body__FJ1795,FJ1795,pineal body,Pineal body,SUBCORTICAL_STRUCTURES,deep_gray_matter,,"FMA62033,FMA84081",True
+BodyParts3D,right_amygdala__FJ1829,FJ1829,right amygdala,Right amygdala,SUBCORTICAL_STRUCTURES,deep_gray_matter,R,FMA72832,True
+BodyParts3D,right_caudate_nucleus__FJ1802,FJ1802,right caudate nucleus,Right caudate nucleus,SUBCORTICAL_STRUCTURES,deep_gray_matter,R,FMA72826,True
+BodyParts3D,right_globus_pallidus__FJ1805,FJ1805,right globus pallidus,Right globus pallidus,SUBCORTICAL_STRUCTURES,deep_gray_matter,R,FMA72830,True
+BodyParts3D,right_hippocampus__FJ1807,FJ1807,right hippocampus,Right hippocampus,SUBCORTICAL_STRUCTURES,hippocampus,R,"FMA242609,FMA261139,FMA72713",True
+BodyParts3D,right_lateral_geniculate_body__FJ1813,FJ1813,right lateral geniculate body,Right lateral geniculate body,SUBCORTICAL_STRUCTURES,deep_gray_matter,R,FMA73303,True
+BodyParts3D,right_medial_geniculate_body__FJ1816,FJ1816,right medial geniculate body,Right medial geniculate body,SUBCORTICAL_STRUCTURES,deep_gray_matter,R,FMA73309,True
+BodyParts3D,right_putamen__FJ1823,FJ1823,right putamen,Right putamen,SUBCORTICAL_STRUCTURES,deep_gray_matter,R,FMA72828,True
+BodyParts3D,right_stria_medullaris_of_thalamus__FJ1824,FJ1824,right stria medullaris of thalamus,Right stria medullaris of thalamus,SUBCORTICAL_STRUCTURES,deep_gray_matter,R,FMA73413,True
+BodyParts3D,right_thalamus__FJ1827,FJ1827,right thalamus,Right thalamus,SUBCORTICAL_STRUCTURES,deep_gray_matter,R,FMA258714,True
+BodyParts3D,tuber_cinereum_L__FJ1780,FJ1780,tuber cinereum,Left tuber cinereum,SUBCORTICAL_STRUCTURES,deep_gray_matter,L,"FMA62028,FMA62327",True
+BodyParts3D,tuber_cinereum_R__FJ1828,FJ1828,tuber cinereum,Right tuber cinereum,SUBCORTICAL_STRUCTURES,deep_gray_matter,R,"FMA62028,FMA62327",True
+BodyParts3D,anterior_commissure__FJ1734,FJ1734,anterior commissure,Anterior commissure,OTHER_BRAIN_STRUCTURES,white_matter,,FMA61961,True
+BodyParts3D,cerebral_aqueduct__FJ1738,FJ1738,cerebral aqueduct,Cerebral aqueduct,OTHER_BRAIN_STRUCTURES,ventricular_system,,FMA78467,True
+BodyParts3D,choroid_plexus_of_cerebral_hemisphere_L__FJ1755,FJ1755,choroid plexus of cerebral hemisphere,Left choroid plexus of cerebral hemisphere,OTHER_BRAIN_STRUCTURES,ventricular_system,L,"FMA242770,FMA61934",True
+BodyParts3D,choroid_plexus_of_cerebral_hemisphere_R__FJ1803,FJ1803,choroid plexus of cerebral hemisphere,Right choroid plexus of cerebral hemisphere,OTHER_BRAIN_STRUCTURES,ventricular_system,R,"FMA242770,FMA61934",True
+BodyParts3D,commissure_of_fornix_of_forebrain__FJ1741,FJ1741,commissure of fornix of forebrain,Commissure of fornix of forebrain,OTHER_BRAIN_STRUCTURES,white_matter,,FMA61970,True
+BodyParts3D,corpus_callosum__FJ1742,FJ1742,corpus callosum,Corpus callosum,OTHER_BRAIN_STRUCTURES,white_matter,,FMA86464,True
+BodyParts3D,fourth_ventricle__FJ1731,FJ1731,fourth ventricle,Fourth ventricle,OTHER_BRAIN_STRUCTURES,ventricular_system,,FMA78469,True
+BodyParts3D,lamina_terminalis__FJ1764,FJ1764,lamina terminalis,Lamina terminalis,OTHER_BRAIN_STRUCTURES,white_matter,,"FMA61975,FMA67951,FMA83856",True
+BodyParts3D,lamina_terminalis_R__FJ1812,FJ1812,lamina terminalis,Right lamina terminalis,OTHER_BRAIN_STRUCTURES,white_matter,R,"FMA61975,FMA67951,FMA83856",True
+BodyParts3D,left_fornix_of_forebrain__FJ1756,FJ1756,left fornix of forebrain,Left fornix of forebrain,OTHER_BRAIN_STRUCTURES,white_matter,L,FMA72925,True
+BodyParts3D,left_internal_capsule__FJ1750,FJ1750,left internal capsule,Left internal capsule,OTHER_BRAIN_STRUCTURES,white_matter,L,FMA72907,True
+BodyParts3D,left_lateral_ventricle__FJ1767,FJ1767,left lateral ventricle,Left lateral ventricle,OTHER_BRAIN_STRUCTURES,ventricular_system,L,FMA78450,True
+BodyParts3D,left_stria_terminalis__FJ1778,FJ1778,left stria terminalis,Left stria terminalis,OTHER_BRAIN_STRUCTURES,white_matter,L,FMA72940,True
+BodyParts3D,posterior_commissure__FJ1799,FJ1799,posterior commissure,Posterior commissure,OTHER_BRAIN_STRUCTURES,white_matter,,"FMA62072,FMA62445",True
+BodyParts3D,right_fornix_of_forebrain__FJ1804,FJ1804,right fornix of forebrain,Right fornix of forebrain,OTHER_BRAIN_STRUCTURES,white_matter,R,FMA72924,True
+BodyParts3D,right_internal_capsule__FJ1751,FJ1751,right internal capsule,Right internal capsule,OTHER_BRAIN_STRUCTURES,white_matter,R,FMA72906,True
+BodyParts3D,right_lateral_ventricle__FJ1814,FJ1814,right lateral ventricle,Right lateral ventricle,OTHER_BRAIN_STRUCTURES,ventricular_system,R,FMA78449,True
+BodyParts3D,septum_of_neuraxis__FJ1832,FJ1832,septum of neuraxis,Septum of neuraxis,OTHER_BRAIN_STRUCTURES,white_matter,,"FMA61842,FMA83904",True
+BodyParts3D,stria_terminalis__FJ1825,FJ1825,stria terminalis,Stria terminalis,OTHER_BRAIN_STRUCTURES,white_matter,,"FMA61974,FMA67950",True
+BodyParts3D,third_ventricle__FJ1730,FJ1730,third ventricle,Third ventricle,OTHER_BRAIN_STRUCTURES,ventricular_system,,FMA78454,True
+BodyParts3D,white_matter_of_left_cerebral_hemisphere__FJ1758,FJ1758,white matter of left cerebral hemisphere,White matter of left cerebral hemisphere,OTHER_BRAIN_STRUCTURES,white_matter,L,FMA260794,True
+BodyParts3D,white_matter_of_right_cerebral_hemisphere__FJ1806,FJ1806,white matter of right cerebral hemisphere,White matter of right cerebral hemisphere,OTHER_BRAIN_STRUCTURES,white_matter,R,FMA260791,True
+BodyParts3D,C1_atlas__FJ3176,FJ3176,atlas,Atlas,VERTEBRAE,cervical,,FMA12519,True
+BodyParts3D,C2_axis__FJ3177,FJ3177,axis,Axis,VERTEBRAE,cervical,,FMA12520,True
+BodyParts3D,C3_third_cervical_vertebra__FJ3161,FJ3161,third cervical vertebra,Third cervical vertebra,VERTEBRAE,cervical,,FMA12521,True
+BodyParts3D,C4_fourth_cervical_vertebra__FJ3164,FJ3164,fourth cervical vertebra,Fourth cervical vertebra,VERTEBRAE,cervical,,FMA12522,True
+BodyParts3D,C5_fifth_cervical_vertebra__FJ3167,FJ3167,fifth cervical vertebra,Fifth cervical vertebra,VERTEBRAE,cervical,,FMA12523,True
+BodyParts3D,C6_sixth_cervical_vertebra__FJ3170,FJ3170,sixth cervical vertebra,Sixth cervical vertebra,VERTEBRAE,cervical,,FMA12524,True
+BodyParts3D,C7_seventh_cervical_vertebra__FJ3172,FJ3172,seventh cervical vertebra,Seventh cervical vertebra,VERTEBRAE,cervical,,FMA12525,True
+BodyParts3D,T1_first_thoracic_vertebra__FJ3158,FJ3158,first thoracic vertebra,First thoracic vertebra,VERTEBRAE,thoracic,,FMA9165,True
+BodyParts3D,T2_second_thoracic_vertebra__FJ3160,FJ3160,second thoracic vertebra,Second thoracic vertebra,VERTEBRAE,thoracic,,FMA9187,True
+BodyParts3D,T3_third_thoracic_vertebra__FJ3163,FJ3163,third thoracic vertebra,Third thoracic vertebra,VERTEBRAE,thoracic,,FMA9209,True
+BodyParts3D,T4_fourth_thoracic_vertebra__FJ3166,FJ3166,fourth thoracic vertebra,Fourth thoracic vertebra,VERTEBRAE,thoracic,,FMA9248,True
+BodyParts3D,T5_fifth_thoracic_vertebra__FJ3169,FJ3169,fifth thoracic vertebra,Fifth thoracic vertebra,VERTEBRAE,thoracic,,FMA9922,True
+BodyParts3D,T6_sixth_thoracic_vertebra__FJ3171,FJ3171,sixth thoracic vertebra,Sixth thoracic vertebra,VERTEBRAE,thoracic,,FMA9945,True
+BodyParts3D,T7_seventh_thoracic_vertebra__FJ3173,FJ3173,seventh thoracic vertebra,Seventh thoracic vertebra,VERTEBRAE,thoracic,,FMA9968,True
+BodyParts3D,T8_eighth_thoracic_vertebra__FJ3174,FJ3174,eighth thoracic vertebra,Eighth thoracic vertebra,VERTEBRAE,thoracic,,FMA9991,True
+BodyParts3D,T9_ninth_thoracic_vertebra__FJ3175,FJ3175,ninth thoracic vertebra,Ninth thoracic vertebra,VERTEBRAE,thoracic,,FMA10014,True
+BodyParts3D,T10_tenth_thoracic_vertebra__FJ3154,FJ3154,tenth thoracic vertebra,Tenth thoracic vertebra,VERTEBRAE,thoracic,,FMA10037,True
+BodyParts3D,T11_eleventh_thoracic_vertebra__FJ3155,FJ3155,eleventh thoracic vertebra,Eleventh thoracic vertebra,VERTEBRAE,thoracic,,FMA10059,True
+BodyParts3D,T12_twelfth_thoracic_vertebra__FJ3156,FJ3156,twelfth thoracic vertebra,Twelfth thoracic vertebra,VERTEBRAE,thoracic,,FMA10081,True
+BodyParts3D,L1_first_lumbar_vertebra__FJ3157,FJ3157,first lumbar vertebra,First lumbar vertebra,VERTEBRAE,lumbar,,FMA13072,True
+BodyParts3D,L2_second_lumbar_vertebra__FJ3159,FJ3159,second lumbar vertebra,Second lumbar vertebra,VERTEBRAE,lumbar,,FMA13073,True
+BodyParts3D,L3_third_lumbar_vertebra__FJ3162,FJ3162,third lumbar vertebra,Third lumbar vertebra,VERTEBRAE,lumbar,,FMA13074,True
+BodyParts3D,L4_fourth_lumbar_vertebra__FJ3165,FJ3165,fourth lumbar vertebra,Fourth lumbar vertebra,VERTEBRAE,lumbar,,FMA13075,True
+BodyParts3D,L5_fifth_lumbar_vertebra__FJ3168,FJ3168,fifth lumbar vertebra,Fifth lumbar vertebra,VERTEBRAE,lumbar,,FMA13076,True
+BodyParts3D,S_sacrum__FJ3393,FJ3393,sacrum,Sacrum,VERTEBRAE,sacral,,"FMA16202,FMA24228",True
+BodyParts3D,intervertebral_disk_of_axis__FJ3202,FJ3202,intervertebral disk of axis,Intervertebral disk of axis,INTERVERTEBRAL_DISCS,disc,,"FMA25058,FMA25571",True
+BodyParts3D,intervertebral_disk_of_third_cervical_vertebra__FJ3213,FJ3213,intervertebral disk of third cervical vertebra,Intervertebral disk of third cervical vertebra,INTERVERTEBRAL_DISCS,disc,,"FMA13896,FMA26078",True
+BodyParts3D,intervertebral_disk_of_fourth_cervical_vertebra__FJ3218,FJ3218,intervertebral disk of fourth cervical vertebra,Intervertebral disk of fourth cervical vertebra,INTERVERTEBRAL_DISCS,disc,,"FMA13897,FMA26083",True
+BodyParts3D,intervertebral_disk_of_fifth_cervical_vertebra__FJ3219,FJ3219,intervertebral disk of fifth cervical vertebra,Intervertebral disk of fifth cervical vertebra,INTERVERTEBRAL_DISCS,disc,,"FMA13898,FMA26084",True
+BodyParts3D,intervertebral_disk_of_sixth_cervical_vertebra__FJ3220,FJ3220,intervertebral disk of sixth cervical vertebra,Intervertebral disk of sixth cervical vertebra,INTERVERTEBRAL_DISCS,disc,,"FMA13899,FMA26085",True
+BodyParts3D,intervertebral_disk_of_seventh_cervical_vertebra__FJ3221,FJ3221,intervertebral disk of seventh cervical vertebra,Intervertebral disk of seventh cervical vertebra,INTERVERTEBRAL_DISCS,disc,,"FMA13900,FMA26086",True
+BodyParts3D,intervertebral_disk_of_first_thoracic_vertebra__FJ3222,FJ3222,intervertebral disk of first thoracic vertebra,Intervertebral disk of first thoracic vertebra,INTERVERTEBRAL_DISCS,disc,,"FMA10458,FMA26089",True
+BodyParts3D,intervertebral_disk_of_second_thoracic_vertebra__FJ3223,FJ3223,intervertebral disk of second thoracic vertebra,Intervertebral disk of second thoracic vertebra,INTERVERTEBRAL_DISCS,disc,,"FMA13495,FMA26094",True
+BodyParts3D,intervertebral_disk_of_third_thoracic_vertebra__FJ3224,FJ3224,intervertebral disk of third thoracic vertebra,Intervertebral disk of third thoracic vertebra,INTERVERTEBRAL_DISCS,disc,,"FMA13500,FMA26095",True
+BodyParts3D,intervertebral_disk_of_fourth_thoracic_vertebra__FJ3203,FJ3203,intervertebral disk of fourth thoracic vertebra,Intervertebral disk of fourth thoracic vertebra,INTERVERTEBRAL_DISCS,disc,,"FMA13501,FMA26096",True
+BodyParts3D,intervertebral_disk_of_fifth_thoracic_vertebra__FJ3204,FJ3204,intervertebral disk of fifth thoracic vertebra,Intervertebral disk of fifth thoracic vertebra,INTERVERTEBRAL_DISCS,disc,,"FMA13502,FMA26097",True
+BodyParts3D,intervertebral_disk_of_sixth_thoracic_vertebra__FJ3205,FJ3205,intervertebral disk of sixth thoracic vertebra,Intervertebral disk of sixth thoracic vertebra,INTERVERTEBRAL_DISCS,disc,,"FMA13503,FMA26098",True
+BodyParts3D,intervertebral_disk_of_seventh_thoracic_vertebra__FJ3206,FJ3206,intervertebral disk of seventh thoracic vertebra,Intervertebral disk of seventh thoracic vertebra,INTERVERTEBRAL_DISCS,disc,,"FMA13504,FMA26099",True
+BodyParts3D,intervertebral_disk_of_eighth_thoracic_vertebra__FJ3207,FJ3207,intervertebral disk of eighth thoracic vertebra,Intervertebral disk of eighth thoracic vertebra,INTERVERTEBRAL_DISCS,disc,,"FMA13505,FMA26100",True
+BodyParts3D,intervertebral_disk_of_ninth_thoracic_vertebra__FJ3208,FJ3208,intervertebral disk of ninth thoracic vertebra,Intervertebral disk of ninth thoracic vertebra,INTERVERTEBRAL_DISCS,disc,,"FMA13506,FMA26101",True
+BodyParts3D,intervertebral_disk_of_tenth_thoracic_vertebra__FJ3209,FJ3209,intervertebral disk of tenth thoracic vertebra,Intervertebral disk of tenth thoracic vertebra,INTERVERTEBRAL_DISCS,disc,,"FMA13507,FMA26102",True
+BodyParts3D,intervertebral_disk_of_eleventh_thoracic_vertebra__FJ3210,FJ3210,intervertebral disk of eleventh thoracic vertebra,Intervertebral disk of eleventh thoracic vertebra,INTERVERTEBRAL_DISCS,disc,,"FMA13508,FMA26103",True
+BodyParts3D,intervertebral_disk_of_first_lumbar_vertebra__FJ3212,FJ3212,intervertebral disk of first lumbar vertebra,Intervertebral disk of first lumbar vertebra,INTERVERTEBRAL_DISCS,disc,,"FMA16033,FMA26105",True
+BodyParts3D,intervertebral_disk_of_second_lumbar_vertebra__FJ3214,FJ3214,intervertebral disk of second lumbar vertebra,Intervertebral disk of second lumbar vertebra,INTERVERTEBRAL_DISCS,disc,,"FMA16034,FMA26106",True
+BodyParts3D,intervertebral_disk_of_third_lumbar_vertebra__FJ3215,FJ3215,intervertebral disk of third lumbar vertebra,Intervertebral disk of third lumbar vertebra,INTERVERTEBRAL_DISCS,disc,,"FMA16035,FMA26107",True
+BodyParts3D,intervertebral_disk_of_fourth_lumbar_vertebra__FJ3216,FJ3216,intervertebral disk of fourth lumbar vertebra,Intervertebral disk of fourth lumbar vertebra,INTERVERTEBRAL_DISCS,disc,,"FMA16036,FMA26108",True
+BodyParts3D,intervertebral_disk_of_fifth_lumbar_vertebra__FJ3217,FJ3217,intervertebral disk of fifth lumbar vertebra,Intervertebral disk of fifth lumbar vertebra,INTERVERTEBRAL_DISCS,disc,,"FMA16037,FMA26109",True
+BodyParts3D,intervertebral_disk__FJ3211,FJ3211,intervertebral disk,Intervertebral disk,INTERVERTEBRAL_DISCS,disc,,"FMA10446,FMA25511",True
+BodyParts3D,spinal_cord__FJ1737,FJ1737,spinal cord,Spinal cord,SPINAL_CORD,spinal_cord,,"FMA75007,FMA7647,FMA78497",True
